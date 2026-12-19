@@ -1,0 +1,325 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="healthsync" name="Chen ERD">
+    <mxGraphModel grid="1" page="1" pageWidth="1000" pageHeight="550">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="patient" value="Patient" style="rounded=0;fillColor=#e5edf5;fontStyle=1;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="124.0" y="121.0" width="112" height="38" />
+        </mxCell>
+        <mxCell id="doctor" value="Doctor" style="rounded=0;fillColor=#e5edf5;fontStyle=1;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="759.0" y="121.0" width="112" height="38" />
+        </mxCell>
+        <mxCell id="visit" value="Visit" style="rounded=0;fillColor=#e5edf5;fontStyle=1;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="434.0" y="121.0" width="112" height="38" />
+        </mxCell>
+        <mxCell id="vs" value="Visit Symptom" style="rounded=0;fillColor=#e5edf5;fontStyle=1;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="267.5" y="276.0" width="125" height="38" />
+        </mxCell>
+        <mxCell id="rx" value="Prescription" style="rounded=0;fillColor=#e5edf5;fontStyle=1;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="587.5" y="276.0" width="125" height="38" />
+        </mxCell>
+        <mxCell id="symptom" value="Symptom" style="rounded=0;fillColor=#e5edf5;fontStyle=1;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="275.0" y="401.0" width="110" height="38" />
+        </mxCell>
+        <mxCell id="med" value="Medication" style="rounded=0;fillColor=#e5edf5;fontStyle=1;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="595.0" y="401.0" width="110" height="38" />
+        </mxCell>
+        <mxCell id="attends" value="attends" style="rhombus;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="283.0" y="118.0" width="104" height="44" />
+        </mxCell>
+        <mxCell id="conducts" value="conducts" style="rhombus;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="598.0" y="118.0" width="104" height="44" />
+        </mxCell>
+        <mxCell id="records" value="records" style="rhombus;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="323.0" y="197.0" width="104" height="44" />
+        </mxCell>
+        <mxCell id="issues" value="issues" style="rhombus;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="553.0" y="197.0" width="104" height="44" />
+        </mxCell>
+        <mxCell id="is" value="identifies" style="rhombus;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="278.0" y="338.0" width="104" height="44" />
+        </mxCell>
+        <mxCell id="uses" value="uses" style="rhombus;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="598.0" y="338.0" width="104" height="44" />
+        </mxCell>
+        <mxCell id="patient_patient_id" value="&lt;u&gt;patient_id&lt;/u&gt;" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="45.5" y="60.0" width="85" height="26" />
+        </mxCell>
+        <mxCell id="patient_first_name" value="first_name" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="137.5" y="60.0" width="85" height="26" />
+        </mxCell>
+        <mxCell id="patient_last_name" value="last_name" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="230.5" y="60.0" width="85" height="26" />
+        </mxCell>
+        <mxCell id="patient_dob" value="dob" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="106.0" y="188.0" width="78" height="26" />
+        </mxCell>
+        <mxCell id="doctor_doctor_id" value="&lt;u&gt;doctor_id&lt;/u&gt;" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="722.5" y="60.0" width="85" height="26" />
+        </mxCell>
+        <mxCell id="doctor_doctor_name" value="doctor_name" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="816.0" y="60.0" width="98" height="26" />
+        </mxCell>
+        <mxCell id="doctor_specialty" value="specialty" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="811.0" y="187.0" width="88" height="26" />
+        </mxCell>
+        <mxCell id="visit_log_id" value="&lt;u&gt;log_id&lt;/u&gt;" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="342.5" y="60.0" width="75" height="26" />
+        </mxCell>
+        <mxCell id="visit_created_at" value="created_at" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="425.0" y="60.0" width="98" height="26" />
+        </mxCell>
+        <mxCell id="visit_has_assessment" value="has_assessment" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="533.5" y="60.0" width="113" height="26" />
+        </mxCell>
+        <mxCell id="vs_log_id" value="&lt;u&gt;log_id&lt;/u&gt;" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="94.5" y="252.0" width="81" height="26" />
+        </mxCell>
+        <mxCell id="vs_position" value="&lt;u&gt;position&lt;/u&gt;" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="94.5" y="307.0" width="81" height="26" />
+        </mxCell>
+        <mxCell id="rx_log_id" value="&lt;u&gt;log_id&lt;/u&gt;" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="763.0" y="240.0" width="84" height="26" />
+        </mxCell>
+        <mxCell id="rx_position" value="&lt;u&gt;position&lt;/u&gt;" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="817.0" y="280.0" width="84" height="26" />
+        </mxCell>
+        <mxCell id="rx_dosage" value="dosage" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="817.0" y="325.0" width="84" height="26" />
+        </mxCell>
+        <mxCell id="rx_refills" value="refills" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="750.0" y="362.0" width="84" height="26" />
+        </mxCell>
+        <mxCell id="symptom_symptom_id" value="&lt;u&gt;symptom_id&lt;/u&gt;" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="116.0" y="389.0" width="104" height="26" />
+        </mxCell>
+        <mxCell id="symptom_symptom_name" value="symptom_name" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="106.5" y="440.0" width="117" height="26" />
+        </mxCell>
+        <mxCell id="med_medication_id" value="&lt;u&gt;medication_id&lt;/u&gt;" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="757.5" y="411.0" width="115" height="26" />
+        </mxCell>
+        <mxCell id="med_medication_name" value="medication_name" style="ellipse;fillColor=#ffffff;strokeColor=#394452;fontColor=#171e28;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="754.0" y="453.0" width="130" height="26" />
+        </mxCell>
+        <mxCell id="edge0" value="1" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="patient" target="attends">
+          <mxGeometry as="geometry" relative="1" y="-10" />
+        </mxCell>
+        <mxCell id="edge1" value="N" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="attends" target="visit">
+          <mxGeometry as="geometry" relative="1" y="-10" />
+        </mxCell>
+        <mxCell id="edge2" value="N" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="visit" target="conducts">
+          <mxGeometry as="geometry" relative="1" y="-10" />
+        </mxCell>
+        <mxCell id="edge3" value="1" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="conducts" target="doctor">
+          <mxGeometry as="geometry" relative="1" y="-10" />
+        </mxCell>
+        <mxCell id="edge4" value="1" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="visit" target="records">
+          <mxGeometry as="geometry" relative="1" y="-10" />
+        </mxCell>
+        <mxCell id="edge5" value="N" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="records" target="vs">
+          <mxGeometry as="geometry" relative="1" y="-10" />
+        </mxCell>
+        <mxCell id="edge6" value="1" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="visit" target="issues">
+          <mxGeometry as="geometry" relative="1" y="-10" />
+        </mxCell>
+        <mxCell id="edge7" value="N" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="issues" target="rx">
+          <mxGeometry as="geometry" relative="1" y="-10" />
+        </mxCell>
+        <mxCell id="edge8" value="N" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="vs" target="is">
+          <mxGeometry as="geometry" relative="1" y="-10" />
+        </mxCell>
+        <mxCell id="edge9" value="1" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="is" target="symptom">
+          <mxGeometry as="geometry" relative="1" y="-10" />
+        </mxCell>
+        <mxCell id="edge10" value="N" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="rx" target="uses">
+          <mxGeometry as="geometry" relative="1" y="-10" />
+        </mxCell>
+        <mxCell id="edge11" value="1" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="uses" target="med">
+          <mxGeometry as="geometry" relative="1" y="-10" />
+        </mxCell>
+        <mxCell id="edge12" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="patient" target="patient_patient_id">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge13" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="patient" target="patient_first_name">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge14" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="patient" target="patient_last_name">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge15" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="patient" target="patient_dob">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge16" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="doctor" target="doctor_doctor_id">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge17" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="doctor" target="doctor_doctor_name">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge18" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="doctor" target="doctor_specialty">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge19" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="visit" target="visit_log_id">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge20" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="visit" target="visit_created_at">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge21" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="visit" target="visit_has_assessment">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge22" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="vs" target="vs_log_id">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge23" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="vs" target="vs_position">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge24" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="rx" target="rx_log_id">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge25" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="rx" target="rx_position">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge26" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="rx" target="rx_dosage">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge27" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="rx" target="rx_refills">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge28" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="symptom" target="symptom_symptom_id">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge29" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="symptom" target="symptom_symptom_name">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge30" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="med" target="med_medication_id">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+        <mxCell id="edge31" value="" style="endArrow=none;html=1;strokeColor=#394452;labelBackgroundColor=#ffffff;fontStyle=1;" edge="1" parent="1" source="med" target="med_medication_name">
+          <mxGeometry as="geometry" relative="1" y="0" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="healthsync-schema" name="Relational Schema">
+    <mxGraphModel grid="1" page="1" pageWidth="1060" pageHeight="520">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Patient" value="&lt;b&gt;Patient&lt;/b&gt;(" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="70" y="60" width="71" height="23" />
+        </mxCell>
+        <mxCell id="Patient.patient_id" value="&lt;u&gt;patient_id&lt;/u&gt;, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="141" y="60" width="72" height="23" />
+        </mxCell>
+        <mxCell id="Patient.first_name" value="first_name, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="213" y="60" width="80" height="23" />
+        </mxCell>
+        <mxCell id="Patient.last_name" value="last_name, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="293" y="60" width="76" height="23" />
+        </mxCell>
+        <mxCell id="Patient.dob" value="dob)" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="369" y="60" width="30" height="23" />
+        </mxCell>
+        <mxCell id="Doctor" value="&lt;b&gt;Doctor&lt;/b&gt;(" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="545" y="60" width="63" height="23" />
+        </mxCell>
+        <mxCell id="Doctor.doctor_id" value="&lt;u&gt;doctor_id&lt;/u&gt;, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="608" y="60" width="68" height="23" />
+        </mxCell>
+        <mxCell id="Doctor.doctor_name" value="doctor_name, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="676" y="60" width="97" height="23" />
+        </mxCell>
+        <mxCell id="Doctor.specialty" value="specialty)" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="773" y="60" width="67" height="23" />
+        </mxCell>
+        <mxCell id="Visit" value="&lt;b&gt;Visit&lt;/b&gt;(" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="105" y="190" width="55" height="23" />
+        </mxCell>
+        <mxCell id="Visit.log_id" value="&lt;u&gt;log_id&lt;/u&gt;, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="160" y="190" width="55" height="23" />
+        </mxCell>
+        <mxCell id="Visit.created_at" value="created_at, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="215" y="190" width="81" height="23" />
+        </mxCell>
+        <mxCell id="Visit.patient_id" value="patient_id, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="296" y="190" width="82" height="23" />
+        </mxCell>
+        <mxCell id="Visit.doctor_id" value="doctor_id, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="378" y="190" width="78" height="23" />
+        </mxCell>
+        <mxCell id="Visit.has_assessment" value="has_assessment)" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="456" y="190" width="125" height="23" />
+        </mxCell>
+        <mxCell id="Visit_Symptom" value="&lt;b&gt;Visit_Symptom&lt;/b&gt;(" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="45" y="325" width="119" height="23" />
+        </mxCell>
+        <mxCell id="Visit_Symptom.log_id" value="&lt;u&gt;log_id&lt;/u&gt;, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="164" y="325" width="55" height="23" />
+        </mxCell>
+        <mxCell id="Visit_Symptom.position" value="&lt;u&gt;position&lt;/u&gt;, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="219" y="325" width="67" height="23" />
+        </mxCell>
+        <mxCell id="Visit_Symptom.symptom_id" value="symptom_id)" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="286" y="325" width="95" height="23" />
+        </mxCell>
+        <mxCell id="Prescription" value="&lt;b&gt;Prescription&lt;/b&gt;(" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="475" y="325" width="111" height="23" />
+        </mxCell>
+        <mxCell id="Prescription.log_id" value="&lt;u&gt;log_id&lt;/u&gt;, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="586" y="325" width="55" height="23" />
+        </mxCell>
+        <mxCell id="Prescription.position" value="&lt;u&gt;position&lt;/u&gt;, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="641" y="325" width="67" height="23" />
+        </mxCell>
+        <mxCell id="Prescription.medication_id" value="medication_id, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="708" y="325" width="110" height="23" />
+        </mxCell>
+        <mxCell id="Prescription.dosage" value="dosage, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="818" y="325" width="60" height="23" />
+        </mxCell>
+        <mxCell id="Prescription.refills" value="refills)" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="878" y="325" width="45" height="23" />
+        </mxCell>
+        <mxCell id="Symptom" value="&lt;b&gt;Symptom&lt;/b&gt;(" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="125" y="435" width="71" height="23" />
+        </mxCell>
+        <mxCell id="Symptom.symptom_id" value="&lt;u&gt;symptom_id&lt;/u&gt;, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="196" y="435" width="85" height="23" />
+        </mxCell>
+        <mxCell id="Symptom.symptom_name" value="symptom_name)" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="281" y="435" width="119" height="23" />
+        </mxCell>
+        <mxCell id="Medication" value="&lt;b&gt;Medication&lt;/b&gt;(" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="620" y="435" width="95" height="23" />
+        </mxCell>
+        <mxCell id="Medication.medication_id" value="&lt;u&gt;medication_id&lt;/u&gt;, " parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="715" y="435" width="104" height="23" />
+        </mxCell>
+        <mxCell id="Medication.medication_name" value="medication_name)" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;spacing=0;">
+          <mxGeometry as="geometry" x="819" y="435" width="137" height="23" />
+        </mxCell>
+        <mxCell id="fk0" parent="1" edge="1" source="Visit.patient_id" target="Patient.patient_id" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;endFill=1;exitX=0.38;exitY=0;entryX=0.44;entryY=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="fk1" parent="1" edge="1" source="Visit.doctor_id" target="Doctor.doctor_id" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;endFill=1;exitX=0.38;exitY=0;entryX=0.44;entryY=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="fk2" parent="1" edge="1" source="Visit_Symptom.log_id" target="Visit.log_id" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;endFill=1;exitX=0.34;exitY=0;entryX=0.28;entryY=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="fk3" parent="1" edge="1" source="Prescription.log_id" target="Visit.log_id" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;endFill=1;exitX=0.32;exitY=0;entryX=0.66;entryY=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="fk4" parent="1" edge="1" source="Visit_Symptom.symptom_id" target="Symptom.symptom_id" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;endFill=1;exitX=0.47;exitY=1;entryX=0.4;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="fk5" parent="1" edge="1" source="Prescription.medication_id" target="Medication.medication_id" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;endFill=1;exitX=0.43;exitY=1;entryX=0.44;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
